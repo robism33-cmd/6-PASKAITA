@@ -1,0 +1,65 @@
+/*CSS Komentarai*/
+/* Tiesioginis selektorius */
+body {
+  background-color: rgb(182, 194, 171);
+}
+h1 {
+  /* Properties */
+  color: blue;
+  font-style: italic;
+  text-decoration: underline;
+  border: 1px solid red;
+  text-align: center;
+}
+h2 {
+  /* Properties */
+  color: darkgray;
+  font-style: bold;
+  font-size: 30px;
+  font-family: Arial, Helvetica, sans-serif;
+  text-decoration: underline;
+  border: 1px solid red;
+  text-align: center;
+}
+p {
+  color: red;
+  border: 2px solid green;
+}
+#second-heading {
+  color: rgb(119, 255, 0);
+  font-style: italic;
+  border: 2px dotted orange;
+}
+#third-heading {
+  color: darkmagenta;
+  font-style: oblique;
+  border: 8px double;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 28px;
+}
+.block {
+  border: 1px solid black;
+  margin-bottom: 20px;
+  width: 200px;
+  height: 100px;
+}
+.first {
+  background-color: blue;
+}
+.second {
+  background-color: red;
+}
+.third {
+  background-color: green;
+}
+.primary-button {
+  background-color: orange;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.autor,
+.text a,
+unique-id {
+  color: red;
+}

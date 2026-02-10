@@ -1,0 +1,38 @@
+/* H1 – didžiausia, su mėlynu tekstu */
+h1 {
+  color: darkblue;
+  font-size: 36px;
+  text-align: center;
+}
+
+/* H2 – raudona, kiek mažesnė */
+h2 {
+  color: darkred;
+  font-size: 30px;
+}
+
+/* H3 – žalia */
+h3 {
+  color: darkgreen;
+  font-size: 24px;
+  font-style: italic;
+}
+
+/* H4 – violetinė */
+h4 {
+  color: purple;
+  font-size: 20px;
+}
+
+/* H5 – pilka */
+h5 {
+  color: gray;
+  font-size: 18px;
+}
+
+/* H6 – mažiausia, juoda */
+h6 {
+  color: black;
+  font-size: 16px;
+  text-transform: uppercase;
+}

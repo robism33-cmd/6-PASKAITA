@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="lt">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Trijų stulpelių maketas su Flexbox</title>
+    <style>
+      /* Bendri nustatymai */
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+      }
+
+      /* Viršus */
+      .header {
+        background-color: darkblue;
+        color: white;
+        padding: 20px;
+        text-align: center;
+      }
+
+      /* Pagrindinis konteineris su flexbox */
+      .main {
+        display: flex; /* aktyvuojame Flexbox */
+        margin: 20px;
+        gap: 20px; /* tarpas tarp stulpelių */
+      }
+
+      /* Kairė juosta */
+      .left {
+        flex: 1; /* mažesnė dalis */
+        background-color: lightgray;
+        padding: 15px;
+        border-radius: 10px;
+      }
+
+      /* Vidurinė sritis */
+      .content {
+        flex: 2; /* didžiausias plotis */
+        background-color: white;
+        padding: 20px;
+        border-radius: 10px;
+      }
+
+      /* Dešinė juosta */
+      .right {
+        flex: 1; /* tokia pat kaip kairė */
+        background-color: lightgray;
+        padding: 15px;
+        border-radius: 10px;
+      }
+
+      /* Apačia */
+      .footer {
+        background-color: #333;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Viršutinis blokas -->
+    <div class="header">
+      <h1>Trijų stulpelių puslapis</h1>
+    </div>
+
+    <!-- Trys stulpeliai vienoje eilėje -->
+    <div class="main">
+      <div class="left">
+        <h3>Kairė juosta</h3>
+        <ul>
+          <li><a href="#">Meniu 1</a></li>
+          <li><a href="#">Meniu 2</a></li>
+          <li><a href="#">Meniu 3</a></li>
+        </ul>
+      </div>
+
+      <div class="content">
+        <h2>Pagrindinis turinys</h2>
+        <p>
+          Čia yra pagrindinė informacija, straipsniai ar naujienos. Vidurinė
+          dalis yra platesnė negu šoninės juostos.
+        </p>
+      </div>
+
+      <div class="right">
+        <h3>Dešinė juosta</h3>
+        <p>Papildoma informacija, reklamos arba nuorodos.</p>
+      </div>
+    </div>
+
+    <!-- Apatinis blokas -->
+    <div class="footer">
+      <p>© 2025 Mano svetainė</p>
+    </div>
+  </body>
+</html>

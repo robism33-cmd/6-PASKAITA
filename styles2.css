@@ -1,0 +1,33 @@
+p {
+  color: chocolate;
+}
+block {
+  border: 1px solid black;
+  margin-bottom: 20px;
+  width: 200px;
+  height: 100px;
+}
+.first {
+  background-color: red;
+  width: 400px;
+  height: 100px;
+}
+.second {
+  background-color: green;
+  width: 400px;
+  height: 100px;
+}
+.third {
+  background-color: blue;
+  width: 400px;
+  height: 100px;
+}
+pirmas {
+  color: red;
+}
+antras {
+  color: green;
+}
+trecias {
+  color: blue;
+}

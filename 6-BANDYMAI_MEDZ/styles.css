@@ -1,0 +1,96 @@
+/*CSS komentaras*/
+body {
+  background-color: #dedede;
+}
+/* Tiesioginis selektorius */
+h1 {
+  /* Properties values */
+  color: green;
+  font-style: italic;
+  text-decoration: underline;
+  border: 1px solid red;
+  text-align: center;
+}
+
+/* p { 
+  color: blue;
+  text-align: center;
+  border: 1px solid green;
+}*/
+/* Id selektorius turi būti unikalus kiekvienam HTML tagui */
+#second-heading {
+  /* Properties values */
+  color: blue;
+  border: 2px dotted black;
+}
+
+/* CLASS selektorius kai norime pasirinkti stilių pasirinktiems elementams */
+
+.block {
+  border: 1px solid blue;
+  margin-bottom: 20px;
+  width: 200px;
+  height: 100px;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* CLASS selektoriaus poklasės */
+.first {
+  background-color: blue;
+}
+
+.first:hover {
+  background-color: rgb(139, 29, 117);
+}
+
+.second {
+  background-color: red;
+}
+
+.second:hover {
+  background-color: pink;
+}
+
+.third {
+  background-color: green;
+}
+
+.third:hover {
+  background-color: yellow;
+}
+
+.primary-block {
+  border: 1px solid green;
+  margin-bottom: 20px;
+  width: 400px;
+  height: 100px;
+  color: blue;
+}
+.primary-button {
+  background-color: orange;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.primary-button:hover {
+  opacity: 0.8;
+  width: 500px;
+}
+
+/* CSS selektoriu grupavimas */
+.author,
+.text,
+a,
+#uniqum_id {
+  color: red;
+}
+
+/* CSS selektorius gylyn Nested */
+.nested_paragraph span {
+  color: blue;
+}

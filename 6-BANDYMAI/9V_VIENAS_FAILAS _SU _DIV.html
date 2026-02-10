@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="lt">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Div su Flexbox</title>
+    <style>
+      /* Bendri nustatymai */
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+      }
+
+      /* Viršutinė juosta */
+      .header {
+        background-color: darkblue;
+        color: white;
+        padding: 20px;
+        text-align: center;
+      }
+
+      /* Pagrindinis konteineris su flexbox */
+      .main {
+        display: flex; /* Flexbox aktyvuojamas */
+        margin: 20px;
+        gap: 20px; /* Tarpas tarp blokų */
+      }
+
+      /* Pagrindinis turinys */
+      .content {
+        flex: 3; /* Užima daugiau vietos */
+        background-color: white;
+        padding: 20px;
+        border-radius: 10px;
+      }
+
+      /* Šoninė juosta */
+      .sidebar {
+        flex: 1; /* Užima mažiau vietos */
+        background-color: lightgray;
+        padding: 20px;
+        border-radius: 10px;
+      }
+
+      /* Apačia */
+      .footer {
+        background-color: #333;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Viršus -->
+    <div class="header">
+      <h1>Svetainės pavadinimas</h1>
+    </div>
+
+    <!-- Flex konteineris -->
+    <div class="main">
+      <div class="content">
+        <h2>Pagrindinis turinys</h2>
+        <p>Čia yra pagrindinis straipsnis ar informacija.</p>
+      </div>
+
+      <div class="sidebar">
+        <h3>Šoninė juosta</h3>
+        <ul>
+          <li><a href="#">Nuoroda 1</a></li>
+          <li><a href="#">Nuoroda 2</a></li>
+          <li><a href="#">Nuoroda 3</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Apačia -->
+    <div class="footer">
+      <p>© 2025 Mano svetainė</p>
+    </div>
+  </body>
+</html>

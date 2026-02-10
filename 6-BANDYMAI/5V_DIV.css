@@ -1,0 +1,41 @@
+/* Bendras puslapio fonas */
+body {
+  background-color: #f0f0f0;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Viršutinis blokas (header) */
+.header {
+  background-color: darkblue;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Turinys (content) */
+.content {
+  background-color: white;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 10px;
+  word-spacing: 5px;
+  color: darkgreen;
+}
+
+/* Šoninė juosta (sidebar) */
+.sidebar {
+  background-color: lightgray;
+  padding: 15px;
+  margin: 20px;
+  border: 1px solid #ccc;
+}
+
+/* Apatinis blokas (footer) */
+.footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}

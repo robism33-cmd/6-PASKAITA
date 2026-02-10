@@ -1,0 +1,71 @@
+body {
+  background-color: #f2f2f2;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: blue;
+  text-align: center;
+}
+
+.pirmas {
+  font-style: italic;
+  background-color: #e0e0e0;
+  padding: 15px;
+}
+
+.formuotas {
+  color: purple;
+  text-shadow: 1px;
+  font-weight: bold;
+}
+
+.raudonas {
+  color: red;
+}
+
+.zalias {
+  color: green;
+}
+.melynas {
+  color: blue;
+}
+
+.blokas_r {
+  background-color: red;
+  width: 200px;
+  height: 100px;
+  color: white;
+  margin: 10px 0px;
+  font-weight: bold;
+  font-size: 20px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.blokas_z {
+  background-color: green;
+  width: 200px;
+  height: 100px;
+  color: white;
+  margin: 10px 0px;
+  font-size: 20px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.blokas_m {
+  background-color: blue;
+  width: 200px;
+  height: 100px;
+  color: white;
+  margin: 10px 0px;
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
